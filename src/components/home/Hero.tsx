@@ -154,7 +154,7 @@ export function Hero() {
       <div className="hero-mist hero-mist-2" aria-hidden="true" />
 
       {/* Birds gliding across the sky */}
-      <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      {/* <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         {birds.map((bird, i) => (
           <div
             key={i}
@@ -180,10 +180,10 @@ export function Hero() {
             </svg>
           </div>
         ))}
-      </div>
+      </div> */}
 
       {/* Floating light orbs */}
-      <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      {/* <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         {orbs.map((orb, i) => (
           <span
             key={i}
@@ -197,10 +197,10 @@ export function Hero() {
             }}
           />
         ))}
-      </div>
+      </div> */}
 
       {/* Gentle snowfall */}
-      <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+      {/* <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
         {snowflakes.map((flake, i) => (
           <span
             key={i}
@@ -215,7 +215,7 @@ export function Hero() {
             }}
           />
         ))}
-      </div>
+      </div> */}
 
       <div className="container-page relative py-4 sm:py-10 lg:py-12">
         {/* Phones: heading → form → actions. Desktop: copy and actions on the
